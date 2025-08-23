@@ -2,14 +2,14 @@
 
 using System;
 
-class Program
+static class Program
 {
     static void Main()
     {
         try
         {
-            string filePath = "bookmarks.html"; // Path to exported bookmark file
-            BookmarkParser parser = new BookmarkParser(filePath);
+            const string filePath = "bookmarks.html"; // Path to exported bookmark file
+            BookmarkParser parser = new(filePath);
             List<Bookmark> bookmarks = parser.Parse();
             parser.PrintBookmarks(bookmarks);
         }
